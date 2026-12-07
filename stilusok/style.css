@@ -62,3 +62,32 @@ footer {
   color: #888888;
   font-size: 14px;
 }
+
+html {
+  scroll-behavior: smooth;
+}
+
+nav {
+  background-color: #09152E;
+  text-align: center;
+  padding: 12px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav a {
+  color: #FFFFFF;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #C19A47;
+}
+
+.stadiontema {
+  font-weight: bold;
+}
