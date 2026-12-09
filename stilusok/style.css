@@ -95,3 +95,8 @@ nav a:hover {
   text-decoration: none ;
   color: #C19A47;
  }
+
+ main img {
+  height: 100px;
+  float: right;
+ }
