@@ -32,7 +32,8 @@ section {
   padding: 30px;
   margin-bottom: 30px;           
   border-radius: 8px;            
-  box-shadow: 0 2px 5px rgba(0,0,0,0.05); 
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  overflow: hidden; 
 }
 
 h2 {
@@ -96,7 +97,14 @@ nav a:hover {
   color: #C19A47;
  }
 
+ main h3 {
+  clear: both;
+  padding-top: 15px;
+ }
+
  main img {
-  height: 100px;
+  height: 200px;
   float: right;
+  margin-left: 15px;
+  margin-bottom: 10px;
  }
